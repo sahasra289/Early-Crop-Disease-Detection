@@ -46,36 +46,6 @@ CropShield is a fullstack agricultural intelligence platform designed to empower
 
 ---
 
-## 🚀 Running the Project
-
-### Prerequisites
-- Node.js 18+ and npm installed
-
-### Quick Start
-
-1. **Install dependencies**:
-   ```bash
-   # From root c:\codex
-   npm run install:all
-   ```
-
-2. **Start Backend API Server (Port 5000)**:
-   ```bash
-   npm run dev:server
-   ```
-
-3. **Start Frontend Client Server (Port 5173)**:
-   ```bash
-   npm run dev:client
-   ```
-
-4. Open your browser and navigate to:
-   ```
-   http://localhost:5173
-   ```
-
----
-
 ## 📡 API Endpoints
 
 | Method | Endpoint | Description |
